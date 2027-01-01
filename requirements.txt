@@ -1,0 +1,8 @@
+numpy
+pandas>=2.0
+scipy
+scikit-learn
+joblib
+requests
+tensorflow>=2.16
+pytest
